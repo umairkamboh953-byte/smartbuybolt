@@ -142,7 +142,7 @@ export default function ProductDetails() {
             {discount > 0 && <span className="badge absolute left-4 top-4 bg-error-500 text-white text-sm px-3 py-1">-{discount}% OFF</span>}
           </motion.div>
           {product.images.length > 1 && (
-            <div className="mt-4 flex gap-3">
+            <div className="mt-4 flex gap-3 overflow-x-auto scrollbar-hide pb-1">
               {product.images.map((img, i) => (
                 <button
                   key={i}
@@ -240,7 +240,7 @@ export default function ProductDetails() {
           </div>
 
           {/* Actions */}
-          <div className="mt-6 flex gap-3">
+          <div className="mt-6 flex flex-wrap gap-3">
             <button onClick={handleAddToCart} disabled={product.stock === 0} className="btn-secondary flex-1">
               {added ? <Check className="h-4 w-4 text-success-600" /> : <ShoppingBag className="h-4 w-4" />}
               {added ? 'Added!' : 'Add to Cart'}
@@ -274,7 +274,7 @@ export default function ProductDetails() {
 
       {/* Tabs */}
       <div className="mt-12">
-        <div className="flex gap-1 border-b border-gray-200">
+        <div className="flex gap-1 overflow-x-auto scrollbar-hide border-b border-gray-200">
           {(['description', 'specifications', 'reviews'] as const).map((tab) => (
             <button
               key={tab}

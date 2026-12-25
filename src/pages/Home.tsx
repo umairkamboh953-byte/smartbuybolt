@@ -156,7 +156,7 @@ function HeroSection({ settings }: { settings: StoreSettings | null }) {
 function FeaturedCategories({ categories, loading }: { categories: Category[]; loading: boolean }) {
   if (loading) {
     return (
-      <section className="container-app py-16">
+      <section className="container-app py-10 sm:py-16">
         <h2 className="text-2xl font-bold">Shop by Category</h2>
         <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
           {Array.from({ length: 6 }).map((_, i) => <CategoryCardSkeleton key={i} />)}
@@ -166,7 +166,7 @@ function FeaturedCategories({ categories, loading }: { categories: Category[]; l
   }
 
   return (
-    <section className="container-app py-16">
+    <section className="container-app py-10 sm:py-16">
       <div className="flex items-end justify-between">
         <div>
           <h2 className="text-2xl font-bold sm:text-3xl">Shop by Category</h2>
@@ -210,7 +210,7 @@ function FeaturedCategories({ categories, loading }: { categories: Category[]; l
 
 function FeaturedProducts({ products, loading }: { products: Product[]; loading: boolean }) {
   return (
-    <section className="bg-gray-50 py-16">
+    <section className="bg-gray-50 py-10 sm:py-16">
       <div className="container-app">
         <div className="flex items-end justify-between">
           <div>
@@ -258,7 +258,7 @@ function FlashDeals({ products, settings, loading }: { products: Product[]; sett
   if (!loading && products.length === 0) return null
 
   return (
-    <section className="container-app py-16">
+    <section className="container-app py-10 sm:py-16">
       <div className="rounded-3xl bg-gradient-to-r from-error-500 to-accent-500 p-6 sm:p-8">
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div>
@@ -364,7 +364,7 @@ function WhySmartBuy() {
   ]
 
   return (
-    <section className="bg-gray-50 py-16">
+    <section className="bg-gray-50 py-10 sm:py-16">
       <div className="container-app">
         <div className="text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">Why Smart Buy?</h2>
@@ -397,7 +397,7 @@ function TrendingProducts({ products, loading }: { products: Product[]; loading:
   if (!loading && products.length === 0) return null
 
   return (
-    <section className="container-app py-16">
+    <section className="container-app py-10 sm:py-16">
       <div className="flex items-end justify-between">
         <div>
           <h2 className="text-2xl font-bold sm:text-3xl">Trending Now</h2>
@@ -434,7 +434,7 @@ function CustomerReviews() {
   ]
 
   return (
-    <section className="bg-gray-50 py-16">
+    <section className="bg-gray-50 py-10 sm:py-16">
       <div className="container-app">
         <div className="text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">What Our Customers Say</h2>

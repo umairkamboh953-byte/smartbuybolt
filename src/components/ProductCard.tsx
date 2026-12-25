@@ -80,7 +80,7 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
             </button>
 
             {/* Hover actions */}
-            <div className="absolute bottom-0 left-0 right-0 flex translate-y-full items-center justify-center gap-2 bg-white/95 p-3 backdrop-blur transition-transform duration-300 group-hover:translate-y-0">
+            <div className="absolute bottom-0 left-0 right-0 flex translate-y-0 items-center justify-center gap-2 bg-white/95 p-3 backdrop-blur transition-transform duration-300 lg:translate-y-full lg:group-hover:translate-y-0">
               <button
                 onClick={handleAddToCart}
                 disabled={product.stock === 0}

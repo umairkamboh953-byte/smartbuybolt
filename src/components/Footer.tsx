@@ -150,7 +150,7 @@ export default function Footer() {
         <div className="container-app py-6">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <p className="text-xs text-gray-500">© {new Date().getFullYear()} Smart Buy. All rights reserved.</p>
-            <div className="flex gap-4">
+            <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
               <span className="text-xs text-gray-500">Cash on Delivery</span>
               <span className="text-xs text-gray-500">EasyPaisa</span>
               <span className="text-xs text-gray-500">JazzCash</span>
